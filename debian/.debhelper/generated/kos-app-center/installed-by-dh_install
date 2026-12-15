@@ -1,0 +1,5 @@
+./appcenter.py
+./assets/appcenter.svg
+./assets/appcenter.svg
+./debian/bin/kos-app-center
+./debian/kos-app-center.desktop

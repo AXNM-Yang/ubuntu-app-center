@@ -1,0 +1,20 @@
+Source: kos-app-center
+Section: utils
+Priority: optional
+Maintainer: KOS App Center contributors <AXNM-Yang@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+
+Package: kos-app-center
+Architecture: all
+Depends:
+ apt,
+ dpkg,
+ python3 (>= 3.9),
+ python3-pyqt6 (>= 6.2),
+ ${misc:Depends}
+Description: desktop application manager for APT, Snap, Flatpak and AppImage
+ KOS App Center finds installed applications by their localized desktop menu
+ names, identifies their package manager, and provides a unified interface
+ for uninstalling them. It can also inspect and install local Debian packages.

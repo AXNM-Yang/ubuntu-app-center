@@ -1,0 +1,5 @@
+kos-app-center (1.1.2-1) unstable; urgency=medium
+
+  * Initial Debian package for the KOS App Center 1.1.2 release.
+
+ -- KOS App Center contributors <AXNM-Yang@users.noreply.github.com>  Tue, 15 Dec 2026 00:55:00 +0000

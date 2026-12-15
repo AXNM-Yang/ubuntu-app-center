@@ -90,6 +90,25 @@ python3 appcenter.py
 
 之后在菜单里搜索「应用中心」即可。
 
+### 构建并发布 `.deb`
+
+仓库提供 Debian 打包配置，可在 Debian / Ubuntu 系统上构建架构无关的 `.deb`：
+
+```bash
+sudo apt install build-essential debhelper dpkg-dev
+dpkg-buildpackage -b -us -uc
+```
+
+成功后，`.deb` 会生成在项目目录的上一级，例如
+`../kos-app-center_1.1.2-1_all.deb`。可将此文件作为 GitHub Release 附件上传。
+用户下载后可通过 `sudo apt install ./kos-app-center_1.1.2-1_all.deb` 安装，
+APT 会从已配置的软件源安装依赖。GitHub Release 是文件下载，不会自动提供
+APT 软件源或后续更新。
+
+每次发布新版本前，请同步更新 `appcenter.py` 中的应用版本和
+`debian/changelog` 中的 Debian 包版本，并在目标 Ubuntu / Debian 版本上
+构建、安装和启动验证。
+
 ## 使用
 
 1. 在搜索框输入中文名、英文名或包名，例如：`微信`、`wechat`、`linuxqq`、`org.nextks`。

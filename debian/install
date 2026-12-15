@@ -1,0 +1,5 @@
+appcenter.py usr/lib/kos-app-center
+assets/appcenter.svg usr/lib/kos-app-center/assets
+assets/appcenter.svg usr/share/icons/hicolor/scalable/apps
+debian/bin/kos-app-center usr/bin
+debian/kos-app-center.desktop usr/share/applications

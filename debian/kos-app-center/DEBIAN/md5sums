@@ -1,0 +1,11 @@
+35c0f60acedd72d9e882a36627373f8a  usr/bin/kos-app-center
+cc11272104cc776a1cba98aa2cdf6d1a  usr/lib/kos-app-center/appcenter.py
+2648298069302a2684a53bdc1d8695a2  usr/lib/kos-app-center/assets/appcenter.svg
+0e3c597d27cc0b31c663ecb7c7e920a0  usr/share/applications/kos-app-center.desktop
+d993dc21b1c99f5ec37c9cf190c2fbdd  usr/share/doc/kos-app-center/CHANGELOG.md
+d01dbc0f731d2c71e28a0677fc5a77ec  usr/share/doc/kos-app-center/LICENSE.gz
+4137d1e75b159a397cf9e917406a41cf  usr/share/doc/kos-app-center/README.en.md.gz
+150845c89827b5db03efbeabfd41c30e  usr/share/doc/kos-app-center/README.md.gz
+1947529fedc0e30384137842067c5e71  usr/share/doc/kos-app-center/changelog.Debian.gz
+417a4e48fb78b2cd429770dd63494ef9  usr/share/doc/kos-app-center/copyright
+2648298069302a2684a53bdc1d8695a2  usr/share/icons/hicolor/scalable/apps/appcenter.svg

@@ -82,6 +82,26 @@ Install a menu entry for the current user and make App Center the default handle
 ./install.sh
 ```
 
+### Build and publish a `.deb`
+
+The repository includes Debian packaging metadata for building an architecture-independent package on Debian / Ubuntu:
+
+```bash
+sudo apt install build-essential debhelper dpkg-dev
+dpkg-buildpackage -b -us -uc
+```
+
+The `.deb` is created in the parent directory, for example
+`../kos-app-center_1.1.2-1_all.deb`. Upload it as a GitHub Release asset.
+Users can install the downloaded package with
+`sudo apt install ./kos-app-center_1.1.2-1_all.deb`; APT resolves dependencies
+from their configured repositories. A GitHub Release is a file download, not an
+APT repository, and does not provide automatic updates.
+
+For each release, keep the application version in `appcenter.py` and the Debian
+package version in `debian/changelog` in sync, then build, install and launch
+test on the target Ubuntu / Debian versions.
+
 ## Safety
 
 - Scanning, metadata reading and dependency simulation are read-only.
