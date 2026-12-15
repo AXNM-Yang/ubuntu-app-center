@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Build
+build/
+dist/
+*.tar.gz
+*.zip
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+*~
+.workbuddy
+
+# Local diagnostics
+apps.json
+*.log
